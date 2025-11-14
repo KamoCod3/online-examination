@@ -1,0 +1,48 @@
+# XAMPP and local development files
+.htaccess
+*.log
+*.tmp
+
+# Database configuration (sensitive - use environment variables in production)
+config.php
+# Keep config.example.php in repository as template
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.bak
+*.cache
+*.temp
+
+# Node modules (if you add any in future)
+node_modules/
+package-lock.json
+
+# Environment files
+.env
+.env.local
+
+# Backup files
+*.sql.bak
+backup/
+
+# Logs
+logs/
+*.log
+

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard - Limko Excels</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="student-dashboard">
+    <!-- Hamburger Menu -->
+
+    <div class="student-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2>Student</h2>
+            <nav>
+                <ul>
+                    <li><a href="student-dashboard.html" class="active">Dashboard</a></li>
+                    <li><a href="student-exams.html">Available Exams</a></li>
+                    <li><a href="student-results.html">Results</a></li>
+                    <li><a href="student-profile.html">Profile</a></li>
+                    <li><a href="#" class="logout">Logout</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-student">
+            <header>
+                <h1>Limko <span style="color: var(--color-primary);">Excels</span></h1>
+                <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+                </button>
+                
+            </header>
+
+            <a href="student-profile.html" style="text-decoration: none; color: inherit;">
+                <div class="profile-card" style="cursor: pointer;">
+                    <div class="profile-avatar">
+                        <img src="Images/Profile_pic.png" alt="Profile pic" width="100%">
+                    </div>
+                    <h3>Username</h3>
+                    <p>example@gmail.com</p>
+                </div>
+            </a>
+
+            <div class="results-section">
+                <h3>Results</h3> 
+                <div class="results-content">
+                    <div class="result-item">
+                        <div class="result-info">
+                            <h4>Subject</h4>
+                            <p>Title</p>
+                        </div>
+                        <div class="result-score">45</div>
+                    </div>
+                    <div class="result-item">
+                        <div class="result-info">
+                            <h4>Subject</h4>
+                            <p>Title</p>
+                        </div>
+                        <div class="result-score">45</div>
+                    </div>
+                </div>
+                    
+                
+            </div>
+
+            <div class="exams-section">
+                <h2>Available exams</h2>
+
+                <div class="exams-content">
+                    <div class="exam-card">
+                        <p><strong>Subject:</strong> Mathematics</p>
+                        <p><strong>Title:</strong> Algebra Final Exam</p>
+                        <p><strong>Marks:</strong> 100</p>
+                        <p><strong>Duration:</strong> 2 hours</p>
+                        <button class="view-btn">View Exam</button>
+                    </div>
+
+                    <div class="exam-card">
+                        <p><strong>Subject:</strong> Physics</p>
+                        <p><strong>Title:</strong> Mechanics Quiz</p>
+                        <p><strong>Marks:</strong> 50</p>
+                        <p><strong>Duration:</strong> 1 hour</p>
+                        <button class="view-btn">View Exam</button>
+                    </div>
+
+                    <div class="exam-card">
+                        <p><strong>Subject:</strong> Chemistry</p>
+                        <p><strong>Title:</strong> Organic Chemistry Test</p>
+                        <p><strong>Marks:</strong> 75</p>
+                        <p><strong>Duration:</strong> 1.5 hours</p>
+                        <button class="view-btn">View Exam</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="api-utils.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
